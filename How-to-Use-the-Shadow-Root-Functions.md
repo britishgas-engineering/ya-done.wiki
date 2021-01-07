@@ -22,12 +22,12 @@ await utils.clickShadowRootElement.call(this, webShadowHost, webShadowRootElemen
 const innerText = await utils.getInnerTextOfShadowRootElement.call(this, webShadowHost, webShadowRootElement);
 ```
 
-##### If we want to interact the webElements using Jquery and CSS selector, we can use the below functions after storing the selectors.
+##### If we want to interact with the web elements using Jquery and CSS selector, we can use the below functions after storing the selectors.
 
 ```js
 import {utils} from 'ya-done';
-const webShadowHostCssSelector = 'ns-cta.bills.list-item';
-const webShadowRootElementCssSelector = '.nds-cta.text.animated';
+const webShadowHostCssSelector = {locator: 'ns-cta.bills.list-item', locatorType: 'css'};
+const webShadowRootElementCssSelector = {locator: '.nds-cta.text.animated', locatorType: 'css'};
 
 //To Click the Element 
 await utils.clickShadowRootElementByCssSelector.call(this, webShadowHostCssSelector, webShadowRootElementCssSelector);
